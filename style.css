@@ -1,0 +1,108 @@
+/* Reset e fontes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #e6f5e6; /* verde claro */
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 2px solid #b3e6b3;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #2a6f2a;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #1f4d1f;
+}
+
+.section {
+  padding: 120px 20px 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section h2 {
+  color: #1f4d1f;
+  margin-bottom: 20px;
+  text-align: center;
+  border-bottom: 2px solid #b3e6b3;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li {
+  background: #ffffffcc;
+  margin: 10px 0;
+  padding: 15px;
+  border-left: 5px solid #2a6f2a;
+  border-radius: 5px;
+}
+
+.reserve-button {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 12px 20px;
+  background-color: #2a6f2a;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.reserve-button:hover {
+  background-color: #1f4d1f;
+}
+
+.home {
+  background-image: url('https://i.ibb.co/fSFt4Rt/leaf-background.png'); /* folhas de árvore */
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: #2a6f2a;
+  padding: 200px 20px;
+}
+
+.presentation h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.presentation p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: auto;
+}

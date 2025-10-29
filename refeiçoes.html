@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refeições - Barraca Paraíso</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="saladas.html">Saladas e Caldos</a></li>
+<li><a href="petiscos.html">Petiscos</a></li>
+<li><a href="porçoes.html">Porções</a></li>
+<li><a href="bebidas.html">Bebidas</a></li>
+<li><a href="drinks.html">Drinks</a></li>
+<li><a href="refeiçoes.html" class="active">Refeições</a></li>
+</ul>
+</nav>
+
+<select id="languageSelector">
+<option value="pt">Português</option>
+<option value="en">English</option>
+<option value="es">Español</option>
+<option value="fr">Français</option>
+<option value="de">Deutsch</option>
+<option value="zh">中文</option>
+<option value="ja">日本語</option>
+</select>
+</header>
+
+<section class="section">
+<h2 data-translate="🍽️ Refeições / Meals">🍽️ Refeições / Meals</h2>
+
+<form id="refeicoesForm">
+
+<!-- PEIXES -->
+<h3>🐟 Peixes / Fish</h3>
+<label><input type="checkbox" name="refeicao" value="Peixe Inteiro"> Peixe Inteiro (Whole Fish) — A Combinar (To Match)</label><br>
+<label><input type="checkbox" name="refeicao" value="Peixe em Posta Inteira"> Peixe em Posta Inteira (Whole Slice Fish) — A Combinar (To Match)</label><br>
+<label><input type="checkbox" name="refeicao" value="Peixe Grelhado"> Peixe Grelhado Atum/Meca (Grilled Fish Tuna/Meca) — R$130,00 / R$145,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Peixe à Milanesa"> Peixe à Milanesa Atum/Meca (Fish Breaded Tuna/Meca) — R$140,00 / R$150,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Peixe ao molho de camarão"> Peixe Atum/Meca ao Molho de Camarão (Fish in Shrimp Sauce Tuna/Meca) — R$145,00 / R$155,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Peixada"> Peixada Atum/Meca (Peixada Tuna/Meca) — R$135,00 / R$145,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Moqueca Mista"> Moqueca Mista Peixe Atum ou Meca/Camarão (Mixed Moqueca Tuna Fish or Meca with Shrimp) — R$160,00 / R$175,00</label><br>
+
+<!-- CAMARÕES -->
+<h3>🦐 Camarões / Shrimp</h3>
+<label><input type="checkbox" name="refeicao" value="Camarão Paraíso"> Camarão Paraíso (Shrimp Paradise) — R$150,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Camarão Grelhado"> Camarão Grelhado (Grilled Shrimp) — R$130,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Camarão Grelhado Filé"> Camarão Grelhado Filé (Grilled Shrimp Fillet) — R$145,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Moqueca de Camarão"> Moqueca de Camarão (Shrimp Stew) — R$145,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Camarão à Milanesa"> Camarão à Milanesa (Breaded Shrimp) — R$140,00</label><br>
+
+<!-- CARNES -->
+<h3>🥩 Carnes / Meats</h3>
+<label><input type="checkbox" name="refeicao" value="Filé Grelhado"> Filé Grelhado (Grilled Fillet) — R$125,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Filé ao Molho Madeira"> Filé ao Molho Madeira (Steak Sauce to Madeira) — R$130,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Carne de Sol"> Carne de Sol (Sun-Dried Meat with Manioc) — R$130,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Carne de Sol com Queijo"> Carne de Sol com Queijo Coalho (Sun-Dried Meat with Curd Cheese) — R$140,00</label><br>
+
+<!-- FRANGOS -->
+<h3>🍗 Frangos / Chicken</h3>
+<label><input type="checkbox" name="refeicao" value="Frango Grelhado"> Frango Grelhado (Grilled Chicken) — R$100,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Frango à Milanesa"> Frango à Milanesa (Chicken Paradise Point) — R$110,00</label><br>
+
+<!-- RISOTOS -->
+<h3>🍛 Risotos / Risottos</h3>
+<label><input type="checkbox" name="refeicao" value="Risoto de Frango"> Risoto de Frango (Chicken Risotto) — Por Reserva (By Reservation)</label><br>
+<label><input type="checkbox" name="refeicao" value="Risoto de Carne"> Risoto de Carne (Meat Risotto) — Por Reserva (By Reservation)</label><br>
+<label><input type="checkbox" name="refeicao" value="Risoto de Camarão"> Risoto de Camarão (Shrimp Risotto) — Por Reserva (By Reservation)</label><br>
+<label><input type="checkbox" name="refeicao" value="Risoto de Frutos do Mar"> Risoto de Frutos do Mar (Seafood Risotto) — Por Reserva (By Reservation)</label><br>
+
+<!-- ESPECIAIS -->
+<h3>🍤 Especiais / Specials</h3>
+<label><input type="checkbox" name="refeicao" value="Lagosta Grelhada"> Lagosta Grelhada (Grilled Lobster) — R$280,00</label><br>
+<label><input type="checkbox" name="refeicao" value="Grelhados do Chefe"> Grelhados do Chefe - Camarão, Peixe, Carne e Frango (Chef’s Grill - Shrimp, Fish, Meat and Chicken)</label><br>
+
+<h4 data-translate="🍽️ Acompanhamentos / Side Dishes">🍽️ Acompanhamentos / Side Dishes</h4>
+<p data-translate="Escolha até 3 (três) acompanhamentos / Choose up to 3 side dishes">Escolha até 3 (três) acompanhamentos / Choose up to 3 side dishes:</p>
+
+<div class="acompanhamentos">
+<label><input type="checkbox" name="acompanhamento" value="Batata Frita"> Batata Frita (Potato Chip)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Macaxeira Frita"> Macaxeira Frita (Manioc Fry)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Feijão"> Feijão (Beans)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Feijão Verde"> Feijão Verde (A Corn Bean)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Arroz"> Arroz (Rice)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Macarrão"> Macarrão (Noodle)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Farofa"> Farofa (Manioc Flour)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Pirão"> Pirão (Stew)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Vinagrete"> Vinagrete (Vinaigrette)</label><br>
+<label><input type="checkbox" name="acompanhamento" value="Purê"> Purê (Mashed Potato)</label><br>
+</div>
+
+<h4>Sobremessa conferir disponível / Desserts check availability</h4>
+
+<button type="button" class="reserve-button" onclick="enviarReserva()">Reservar Selecionados</button>
+</form>
+</section>
+
+<script src="translate.js"></script>
+
+<script>
+function enviarReserva() {
+    const pratos = [...document.querySelectorAll('input[name="refeicao"]:checked')].map(el => el.value);
+    const acompanhamentos = [...document.querySelectorAll('input[name="acompanhamento"]:checked')].map(el => el.value);
+
+    if (pratos.length === 0) {
+        alert("Selecione pelo menos uma refeição antes de reservar!");
+        return;
+    }
+
+    if (acompanhamentos.length > 3) {
+        alert("Escolha no máximo 3 acompanhamentos!");
+        return;
+    }
+
+    const mensagem = `Olá! Gostaria de reservar as seguintes refeições: ${pratos.join(', ')}.
+Acompanhamentos: ${acompanhamentos.length > 0 ? acompanhamentos.join(', ') : 'Nenhum selecionado.'}`;
+    
+    const link = `https://wa.me/5584991694313?text=${encodeURIComponent(mensagem)}`;
+    window.open(link, '_blank');
+}
+</script>
+
+</body>
+</html>
